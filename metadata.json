@@ -1,0 +1,9 @@
+{
+  "name": "Paws-Check",
+  "description": "AI-powered pet health assistant for early symptom detection, triage, and wellness monitoring.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
